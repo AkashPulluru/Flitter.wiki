@@ -1,5 +1,5 @@
 Welcome to the Flitter wiki!
 
-Features [[Features]]
+[[Features]]
 
-Schema [[Schema]]
+[[Schema]]
