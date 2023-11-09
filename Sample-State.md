@@ -8,7 +8,7 @@
         "UserID": 1,
         "Username": "photographyenthusiast",
         "Email": "enthusiast@example.com",
-        "PasswordHash": "hashed_password",
+        "PasswordDigest": "hashed_password",
         "FullName": "John Doe",
         "JoinDate": "2023-01-01",
         "Bio": "Capturing moments, one click at a time.",
