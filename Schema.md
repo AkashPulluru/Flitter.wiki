@@ -129,8 +129,8 @@
 | FollowingUserID    | INT       | FOREIGN KEY, NOT NULL     |
 | FollowDate         | DATETIME  | NOT NULL                  |
 
-+ `FollowerUserID` references `Users(UserID) 
-+ `FollowingUserID` references `Users(UserID) 
++ `FollowerUserID` references `Users` 
++ `FollowingUserID` references `Users`
 + index on `FollowerUserID`
 + index on `FollowingUserID`
 + `belongs_to :follower
