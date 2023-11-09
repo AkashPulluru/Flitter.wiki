@@ -1,3 +1,5 @@
+### Flittr Frontend Routes (Flickr clone)
+
 - **/**
   - Splash
 - **/login**
