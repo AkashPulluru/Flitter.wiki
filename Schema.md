@@ -12,7 +12,7 @@
 | Bio             | TEXT      |                           |
 | Website         | VARCHAR   |                           |
 | ProfilePicture  | VARCHAR   |                           |
-| SessionToken    | String    | UNIQUE                    |
+| SessionToken    | VARCHAR   | UNIQUE                    |
 
 + index on `Username, unique: true`
 + index on `Email, unique: true`
@@ -32,7 +32,6 @@
 | Description     | TEXT      |                           |
 | UploadDate      | DATETIME  | NOT NULL                  |
 | URL             | VARCHAR   | NOT NULL                  |
-| Visibility      | ENUM      | NOT NULL                  |
 
 + `UserID` references `Users`
 + index on `UserID`
