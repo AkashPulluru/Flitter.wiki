@@ -3,20 +3,21 @@
 ```json
 {
   "entities": {
-    "users": {
-      "1": {
-        "UserID": 1,
-        "Username": "photographyenthusiast",
-        "Email": "enthusiast@example.com",
-        "PasswordDigest": "hashed_password",
-        "FullName": "John Doe",
-        "JoinDate": "2023-01-01",
-        "Bio": "Capturing moments, one click at a time.",
-        "Website": "https://photographyenthusiast.com",
-        "ProfilePicture": "https://example.com/profile.jpg"
-""SessionToken": "abcdefghijk"
-
-      }
+  "users": {
+    "1": {
+      "UserID": 1,
+      "Username": "photographyenthusiast",
+      "Email": "enthusiast@example.com",
+      "PasswordDigest": "hashed_password",
+      "FullName": "John Doe",
+      "JoinDate": "2023-01-01",
+      "Bio": "Capturing moments, one click at a time.",
+      "Website": "https://photographyenthusiast.com",
+      "ProfilePicture": "https://example.com/profile.jpg",
+      "SessionToken": "abcdefghijk"
+    }
+  }
+}
     },
     "photos": {
       "101": {
