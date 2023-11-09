@@ -1,21 +1,21 @@
 - **/** - Homepage
   - **/photos**
-    - **/photos/:photoId** 
-    - **/photos/new** 
+    - **/photos/:photoId** - Photo detail page
+    - **/photos/new** - Upload new photo form
   - **/albums**
-    - **/albums/:albumId** 
-    - **/albums/new** 
+    - **/albums/:albumId** - Album detail page
+    - **/albums/new** - Create new album form
   - **/users**
-    - **/users/:userId** 
-    - **/users/:userId/albums** 
-    - **/users/:userId/photos** 
+    - **/users/:userId** - User profile page
+    - **/users/:userId/albums** - User's albums page
+    - **/users/:userId/photos** - User's photos page
   - **/tags**
-    - **/tags/:tagId** 
+    - **/tags/:tagId** - Photos by tag
   - **/favorites**
-    - **/users/:userId/favorites** 
+    - **/users/:userId/favorites** - User's favorite photos
   - **/followers**
-    - **/users/:userId/followers** 
-    - **/users/:userId/following** 
-  - **/search** 
-  - **/login** 
-  - **/signup** 
+    - **/users/:userId/followers** - User's followers list
+    - **/users/:userId/following** - List of users a user is following
+  - **/search** - Search results page
+  - **/login** - Login page
+  - **/signup** - Signup page
