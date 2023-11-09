@@ -1,4 +1,4 @@
-Welcome to the Flitter wiki!
+# Welcome to the Flitter wiki!
 
 [[Features]]
 
