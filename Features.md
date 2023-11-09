@@ -17,7 +17,7 @@
     - Profile fields can be updated at any time by the user.
     - Users can delete their account, which will remove all associated data from the database.
 
-## Day 3: Continue User Creation (Full CRUD)
+## Day 3: Continue User Creation 
 
 
 ## Day 4: Create Photos / Albums (Full CRUD)
