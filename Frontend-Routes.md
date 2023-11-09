@@ -1,15 +1,21 @@
-/
-/Splash
-/Login
-/Signup
-/User/:userId
-/User/:userId/Edit
-/User/:userId/Albums
-/User/:userId/Album/:albumId
-/Photo/:photoId
-/Photo/:photoId/Edit
-/Photos/New
-/Album/New
-/Album/:albumId/Edit
-/Tags/:tagId
-/Search/:searchTerm
+- **/** - Homepage
+  - **/photos**
+    - **/photos/:photoId** 
+    - **/photos/new** 
+  - **/albums**
+    - **/albums/:albumId** 
+    - **/albums/new** 
+  - **/users**
+    - **/users/:userId** 
+    - **/users/:userId/albums** 
+    - **/users/:userId/photos** 
+  - **/tags**
+    - **/tags/:tagId** 
+  - **/favorites**
+    - **/users/:userId/favorites** 
+  - **/followers**
+    - **/users/:userId/followers** 
+    - **/users/:userId/following** 
+  - **/search** 
+  - **/login** 
+  - **/signup** 
