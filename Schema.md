@@ -74,7 +74,7 @@
 | TagID           | INT       | PRIMARY KEY               |
 | TagName         | VARCHAR   | UNIQUE, NOT NULL          |
 
-+ index on `TagName, unique: true`
++ index on `TagName
 + `has_many :photo_tags
 
 ## Photo_Tags Table
@@ -129,8 +129,8 @@
 | FollowingUserID    | INT       | FOREIGN KEY, NOT NULL     |
 | FollowDate         | DATETIME  | NOT NULL                  |
 
-+ `FollowerUserID` references `Users(UserID) as Followers`
-+ `FollowingUserID` references `Users(UserID) as Followings`
++ `FollowerUserID` references `Users(UserID) 
++ `FollowingUserID` references `Users(UserID) 
 + index on `FollowerUserID`
 + index on `FollowingUserID`
 + `belongs_to :follower
