@@ -19,8 +19,8 @@
 + `has_many :albums`
 + `has_many :comments`
 + `has_many :favorites`
-+ `has_many :followings, class_name: 'Followers', foreign_key: 'FollowingUserID'`
-+ `has_many :followers, class_name: 'Followers', foreign_key: 'FollowerUserID'`
++ `has_many :followings
++ `has_many :followers
 
 ## Photos Table
 | Column Name     | Data Type | Constraints               |
@@ -36,8 +36,8 @@
 + `UserID` references `Users`
 + index on `UserID`
 + `belongs_to :user`
-+ `has_many :album_photos, class_name: 'Album_Photos', foreign_key: 'PhotoID'`
-+ `has_many :photo_tags, class_name: 'Photo_Tags', foreign_key: 'PhotoID'`
++ `has_many :album_photos
++ `has_many :photo_tags
 + `has_many :comments`
 + `has_many :favorites`
 
@@ -53,7 +53,7 @@
 + `UserID` references `Users`
 + index on `UserID`
 + `belongs_to :user`
-+ `has_many :album_photos, class_name: 'Album_Photos', foreign_key: 'AlbumID'`
++ `has_many :album_photos
 
 ## Album_Photos Table
 | Column Name     | Data Type | Constraints               |
@@ -75,7 +75,7 @@
 | TagName         | VARCHAR   | UNIQUE, NOT NULL          |
 
 + index on `TagName, unique: true`
-+ `has_many :photo_tags, class_name: 'Photo_Tags', foreign_key: 'TagID'`
++ `has_many :photo_tags
 
 ## Photo_Tags Table
 | Column Name     | Data Type | Constraints               |
@@ -133,5 +133,5 @@
 + `FollowingUserID` references `Users(UserID) as Followings`
 + index on `FollowerUserID`
 + index on `FollowingUserID`
-+ `belongs_to :follower, class_name: 'User', foreign_key: 'FollowerUserID'`
-+ `belongs_to :following, class_name: 'User', foreign_key: 'FollowingUserID'`
++ `belongs_to :follower
++ `belongs_to :following
