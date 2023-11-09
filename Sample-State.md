@@ -1,4 +1,4 @@
-## Sample State for Flittr
+## Sample State for Flittr (Flickr clone)
 
 ```json
 {
