@@ -3,20 +3,17 @@
 - **/login** - Login session Form
 - **/signup** - Signup session form
 - **/photos**
-  - **/photos/:photoId** - Photo detail page
-  - **/photos/new** - Upload new photo form
+  - **/photos/:photoId** - Photo Show
+  - **/photos/new** - Photo Create
 - **/albums**
-  - **/albums/:albumId** - Album detail page
-  - **/albums/new** - Create new album form
+  - **/albums/:albumId** - Album Show
+  - **/albums/new** - Album New
 - **/users**
-  - **/users/:userId** - User profile page
-  - **/users/:userId/albums** - User's albums page
-  - **/users/:userId/photos** - User's photos page
+  - **/users/:userId** - User Show
+  - **/users/:userId/albums** - User Albums Index
+  - **/users/:userId/photos** - User Photos Index
+- **/users/:userId/favorites** - User Favorites Index
+  - **/users/:userId/followers** - User Followers Index
+  - **/users/:userId/following** - User Following Index
 - **/tags**
-  - **/tags/:tagId** - Photos by tag
-- **/favorites**
-  - **/users/:userId/favorites** - User's favorite photos
-- **/followers**
-  - **/users/:userId/followers** - User's followers list
-  - **/users/:userId/following** - List of users a user is following
-- **/search** - Search results page
+  - **/tags/:tagId** - Tag Index
