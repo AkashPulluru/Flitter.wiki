@@ -6,7 +6,7 @@
 | UserID          | INT       | PRIMARY KEY               |
 | Username        | VARCHAR   | UNIQUE, NOT NULL          |
 | Email           | VARCHAR   | UNIQUE, NOT NULL          |
-| PasswordHash    | VARCHAR   | NOT NULL                  |
+| PasswordHash    | VARCHAR   | UNIQUE, NOT NULL          |
 | FullName        | VARCHAR   |                           |
 | JoinDate        | DATE      | NOT NULL                  |
 | Bio             | TEXT      |                           |
