@@ -12,6 +12,7 @@
 | Bio             | TEXT      |                           |
 | Website         | VARCHAR   |                           |
 | ProfilePicture  | VARCHAR   |                           |
+| SessionToken    | String    | UNIQUE                    |
 
 + index on `Username, unique: true`
 + index on `Email, unique: true`
