@@ -1,3 +1,6 @@
+## Sample State for Flittr
+
+json
 {
   "entities": {
     "users": {
