@@ -1,4 +1,6 @@
-- **/** - Homepage
+- **/** - Splash
+  - **/login** - Login session Form
+  - **/signup** - Signup session form
   - **/photos**
     - **/photos/:photoId** - Photo detail page
     - **/photos/new** - Upload new photo form
@@ -17,5 +19,4 @@
     - **/users/:userId/followers** - User's followers list
     - **/users/:userId/following** - List of users a user is following
   - **/search** - Search results page
-  - **/login** - Login page
-  - **/signup** - Signup page
+
