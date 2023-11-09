@@ -1,6 +1,6 @@
 ## Sample State for Flittr
 
-json
+```json
 {
   "entities": {
     "users": {
