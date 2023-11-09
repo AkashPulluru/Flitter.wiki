@@ -1,4 +1,4 @@
-# Flickr Clone Schema
+# Flittr Schema (Flickr Clone)
 
 ## Users Table
 | Column Name     | Data Type | Constraints               |
