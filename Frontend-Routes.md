@@ -5,17 +5,28 @@
 - **/signup**
   - Signup session form
 - **/photos**
-  - **/photos/:photoId** - Photo Show
-  - **/photos/new** - Photo Create
+  - **/photos/:photoId**
+    - Photo Show
+  - **/photos/new**
+    - Photo Create
 - **/albums**
-  - **/albums/:albumId** - Album Show
-  - **/albums/new** - Album New
+  - **/albums/:albumId**
+    - Album Show
+  - **/albums/new**
+    - Album New
 - **/users**
-  - **/users/:userId** - User Show
-  - **/users/:userId/albums** - User Albums Index
-  - **/users/:userId/photos** - User Photos Index
-- **/users/:userId/favorites** - User Favorites Index
-- **/users/:userId/followers** - User Followers Index
-- **/users/:userId/following** - User Following Index
+  - **/users/:userId**
+    - User Show
+  - **/users/:userId/albums**
+    - User Albums Index
+  - **/users/:userId/photos**
+    - User Photos Index
+  - **/users/:userId/favorites**
+    - User Favorites Index
+  - **/users/:userId/followers**
+    - User Followers Index
+  - **/users/:userId/following**
+    - User Following Index
 - **/tags**
-  - **/tags/:tagId** - Tag Show
+  - **/tags/:tagId**
+    - Tag Show
