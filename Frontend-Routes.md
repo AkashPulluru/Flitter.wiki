@@ -1,7 +1,9 @@
 - **/**
   - Splash
-- **/login** - Login session Form
-- **/signup** - Signup session form
+- **/login**
+  - Login session Form
+- **/signup**
+  - Signup session form
 - **/photos**
   - **/photos/:photoId** - Photo Show
   - **/photos/new** - Photo Create
@@ -13,7 +15,7 @@
   - **/users/:userId/albums** - User Albums Index
   - **/users/:userId/photos** - User Photos Index
 - **/users/:userId/favorites** - User Favorites Index
-  - **/users/:userId/followers** - User Followers Index
-  - **/users/:userId/following** - User Following Index
+- **/users/:userId/followers** - User Followers Index
+- **/users/:userId/following** - User Following Index
 - **/tags**
-  - **/tags/:tagId** - Tag Index
+  - **/tags/:tagId** - Tag Show
