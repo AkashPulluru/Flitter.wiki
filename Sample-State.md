@@ -9,11 +9,13 @@
         "Username": "photographyenthusiast",
         "Email": "enthusiast@example.com",
         "PasswordHash": "hashed_password",
-        "FullName": "Shutter Clicker",
+        "FullName": "John Doe",
         "JoinDate": "2023-01-01",
         "Bio": "Capturing moments, one click at a time.",
         "Website": "https://photographyenthusiast.com",
-        "ProfilePicture": "https://examplecdn.com/users/1/profile.jpg"
+        "ProfilePicture": "https://example.com/profile.jpg"
+""SessionToken": "abcdefghijk"
+
       }
     },
     "photos": {
@@ -21,10 +23,9 @@
         "PhotoID": 101,
         "UserID": 1,
         "Title": "Sunset Bliss",
-        "Description": "A serene sunset by the lake.",
-        "UploadDate": "2023-02-15T18:25:43.511Z",
-        "URL": "https://examplecdn.com/photos/101.jpg",
-        "Visibility": "public"
+        "Description": "A  sunset by the lake.",
+        "UploadDate": "2023-02-15",
+        "URL": "https://example.com/photos/101.jpg"
       }
     },
     "albums": {
@@ -59,8 +60,8 @@
         "CommentID": 601,
         "PhotoID": 101,
         "UserID": 1,
-        "CommentText": "Hello World!",
-        "CommentDate": "2023-02-16T09:30:26.123Z"
+        "CommentText": "Hello World It's Akash!",
+        "CommentDate": "2023-02-16"
       }
     },
     "favorites": {
@@ -68,7 +69,7 @@
         "FavoriteID": 701,
         "PhotoID": 101,
         "UserID": 1,
-        "FavoriteDate": "2023-02-16T10:00:00.000Z"
+        "FavoriteDate": "2023-02-16"
       }
     },
     "followers": {
@@ -76,13 +77,9 @@
         "FollowerID": 801,
         "FollowingUserID": 1,
         "FollowerUserID": 2,
-        "FollowDate": "2023-02-14T15:45:00.000Z"
+        "FollowDate": "2023-02-14"
       }
     }
-  },
-  "ui": {
-    "loading": false,
-    "modal": false
   },
   "errors": {
     "photoUpload": ["The photo file is too large"],
