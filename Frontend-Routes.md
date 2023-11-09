@@ -1,1 +1,15 @@
-.
+/
+/Splash
+/Login
+/Signup
+/User/:userId
+/User/:userId/Edit
+/User/:userId/Albums
+/User/:userId/Album/:albumId
+/Photo/:photoId
+/Photo/:photoId/Edit
+/Photos/New
+/Album/New
+/Album/:albumId/Edit
+/Tags/:tagId
+/Search/:searchTerm
