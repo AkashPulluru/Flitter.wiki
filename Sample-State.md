@@ -11,7 +11,7 @@
       "PasswordDigest": "hashed_password",
       "FullName": "John Doe",
       "JoinDate": "2023-01-01",
-      "Bio": "Capturing moments, one click at a time.",
+      "Bio": "Capturing moments forever with pictures",
       "Website": "https://photographyenthusiast.com",
       "ProfilePicture": "https://example.com/profile.jpg",
       "SessionToken": "abcdefghijk"
@@ -24,7 +24,7 @@
         "PhotoID": 101,
         "UserID": 1,
         "Title": "Sunset Bliss",
-        "Description": "A  sunset by the lake.",
+        "Description": "A sunset by the lake.",
         "UploadDate": "2023-02-15",
         "URL": "https://example.com/photos/101.jpg"
       }
@@ -33,8 +33,8 @@
       "201": {
         "AlbumID": 201,
         "UserID": 1,
-        "Title": "Nature's Wonders",
-        "Description": "A collection of nature photography.",
+        "Title": "Natures is Wonderful",
+        "Description": "A bunch of nature photography.",
         "CreationDate": "2023-03-10"
       }
     },
